@@ -34,3 +34,8 @@
 * Synchronize clients only in same sector
 * Automatic client identification with blind RSA
 * Fat-client, thin-server architecture
+
+## Input requirements
+* Keyboard
+* Mouse
+* Gamepads
