@@ -1,0 +1,1 @@
+These are the technical requirements for various aspects of the Rex project
