@@ -9,14 +9,14 @@ Rex will use purpose built technology to help keep the focus of the project clea
 ### What technologies will it use
 Rex will be a game written mostly from scratch with exception to the following technologies
 * SDL2
-* nanovg
 * ODE
+* nanovg
 
 ### When will development begin
 Development for Rex will begin sometime before the end of October or beginning of December of 2018.
 
 ### How long will it take
-The development phase will begin with preparing a working HDR renderer and rendering pipeline for PBR workflow first and foremost. Development of the game is to be announced.
+The development phase will begin with preparing a working HDR renderer and rendering pipeline for PBR workflow first and foremost. Development of the game will be announced shortly thereafter.
 
 ### What will the game be about
-There will be no information about the game until we reach the milestone to begin working on it.
+There will be no information about the game until we reach the base milestone to begin working on the game play aspect of the game.
