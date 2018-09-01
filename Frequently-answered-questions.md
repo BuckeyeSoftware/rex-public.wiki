@@ -1,0 +1,1 @@
+The following is a list of frequently answered questions in regards to the Rex project
