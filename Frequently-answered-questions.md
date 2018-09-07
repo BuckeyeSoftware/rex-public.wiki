@@ -11,6 +11,8 @@ Rex will be a game written mostly from scratch with exception to the following t
 * SDL2
 * ODE
 * nanovg
+* stb_truetype
+* stb_image
 
 ### When will development begin
 Development for Rex will begin sometime before the end of October or beginning of December of 2018.
