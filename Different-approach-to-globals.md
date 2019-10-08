@@ -128,7 +128,7 @@ Now we embed the linked list `node` inside `deferred_node` instead giving us an 
 Doing this type-erasure we lose the ability to pass values to the constructor. We need a place to store constructor arguments and unpack them.
 
 ## Encoding
-This is where things get a little complicated but not too bad. Lets define a recursive template structure that just stores a list of values of any type which we will use to encode arguments.
+This is where things get a little complicated but not too bad. Lets define a recursive template structure that just stores a list of values of any type which we will use to encode arguments. This is basically an implementation of `tuple` except much smaller and inlined here.
 
 ```cpp
 template<typename F, typename... Rs> // F = first, Rs = rest
